@@ -1,0 +1,228 @@
+// Simple seed script that can be run from the browser console or as a standalone script
+// This provides sample data to get started with the app
+
+export const sampleProductData = [
+  {
+    name: 'Classic White T-Shirt',
+    description: 'Premium cotton t-shirt with a comfortable fit. Perfect for everyday wear with its breathable fabric and timeless design.',
+    price: 799,
+    originalPrice: 999,
+    discount: 20,
+    category: 'T-Shirts',
+    image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500',
+    images: [
+      'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500',
+      'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=500',
+    ],
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['White', 'Black', 'Gray'],
+    inStock: true,
+    stockQuantity: 150,
+    featured: true,
+    trending: true,
+    newArrival: false,
+    rating: 4.5,
+    reviewCount: 89,
+    tags: ['casual', 'cotton', 'basics', 'summer'],
+    material: '100% Premium Cotton',
+    care: ['Machine wash cold', 'Tumble dry low', 'Do not bleach'],
+  },
+  {
+    name: 'Slim Fit Denim Jeans',
+    description: 'Modern slim fit jeans with stretch denim for ultimate comfort and style. Features classic 5-pocket design.',
+    price: 2499,
+    originalPrice: 3499,
+    discount: 29,
+    category: 'Jeans',
+    image: 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=500',
+    images: [
+      'https://images.unsplash.com/photo-1542272604-787c3835535d?w=500',
+      'https://images.unsplash.com/photo-1475178626620-a4d074967452?w=500',
+    ],
+    sizes: ['28', '30', '32', '34', '36'],
+    colors: ['Blue', 'Black', 'Gray'],
+    inStock: true,
+    stockQuantity: 85,
+    featured: true,
+    trending: false,
+    newArrival: true,
+    rating: 4.7,
+    reviewCount: 156,
+    tags: ['denim', 'casual', 'slim-fit', 'all-season'],
+    material: '98% Cotton, 2% Elastane',
+    care: ['Machine wash cold', 'Line dry', 'Iron medium heat'],
+  },
+  {
+    name: 'Leather Jacket Premium',
+    description: 'Genuine leather jacket with classic design. Perfect for winter styling with quilted lining for warmth.',
+    price: 5999,
+    originalPrice: 7999,
+    discount: 25,
+    category: 'Jackets',
+    image: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500',
+    images: [
+      'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500',
+      'https://images.unsplash.com/photo-1520975954732-35dd22299614?w=500',
+    ],
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['Black', 'Brown'],
+    inStock: true,
+    stockQuantity: 45,
+    featured: true,
+    trending: true,
+    newArrival: true,
+    rating: 4.9,
+    reviewCount: 234,
+    tags: ['leather', 'winter', 'premium', 'style'],
+    material: 'Genuine Leather',
+    care: ['Dry clean only', 'Do not wash', 'Store in cool dry place'],
+  },
+  {
+    name: 'Cotton Casual Shirt',
+    description: 'Breathable cotton shirt perfect for casual and semi-formal occasions. Regular fit with button-down collar.',
+    price: 1299,
+    originalPrice: 1799,
+    discount: 28,
+    category: 'Shirts',
+    image: 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500',
+    images: [
+      'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500',
+      'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500',
+    ],
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    colors: ['White', 'Blue', 'Pink', 'Gray'],
+    inStock: true,
+    stockQuantity: 120,
+    featured: true,
+    trending: false,
+    newArrival: false,
+    rating: 4.3,
+    reviewCount: 67,
+    tags: ['casual', 'cotton', 'formal', 'office'],
+    material: '100% Cotton',
+    care: ['Machine wash cold', 'Iron on medium', 'Hang to dry'],
+  },
+  {
+    name: 'Sports Track Pants',
+    description: 'Comfortable track pants with moisture-wicking fabric for your workout. Elastic waistband with drawstring.',
+    price: 1499,
+    originalPrice: 1999,
+    discount: 25,
+    category: 'Activewear',
+    image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500',
+    images: [
+      'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500',
+      'https://images.unsplash.com/photo-1598032895397-b9e5c6c5faa8?w=500',
+    ],
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['Black', 'Navy', 'Gray'],
+    inStock: true,
+    stockQuantity: 95,
+    featured: false,
+    trending: true,
+    newArrival: true,
+    rating: 4.6,
+    reviewCount: 112,
+    tags: ['sports', 'activewear', 'comfortable', 'workout'],
+    material: '85% Polyester, 15% Spandex',
+    care: ['Machine wash cold', 'Do not bleach', 'Tumble dry low'],
+  },
+  {
+    name: 'Wool Blend Sweater',
+    description: 'Cozy wool blend sweater to keep you warm during cold weather. Ribbed collar, cuffs, and hem.',
+    price: 2199,
+    originalPrice: 2999,
+    discount: 27,
+    category: 'Sweaters',
+    image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500',
+    images: [
+      'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500',
+      'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500',
+    ],
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['Gray', 'Navy', 'Black', 'Red'],
+    inStock: true,
+    stockQuantity: 70,
+    featured: true,
+    trending: false,
+    newArrival: false,
+    rating: 4.8,
+    reviewCount: 98,
+    tags: ['winter', 'warm', 'wool', 'cozy'],
+    material: '70% Wool, 30% Acrylic',
+    care: ['Hand wash only', 'Lay flat to dry', 'Do not wring'],
+  },
+  {
+    name: 'Chino Trousers',
+    description: 'Classic chino trousers suitable for both casual and formal wear. Slim tapered fit with belt loops.',
+    price: 1799,
+    originalPrice: 2499,
+    discount: 28,
+    category: 'Trousers',
+    image: 'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=500',
+    images: [
+      'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=500',
+      'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=500',
+    ],
+    sizes: ['28', '30', '32', '34', '36'],
+    colors: ['Beige', 'Navy', 'Black', 'Gray'],
+    inStock: true,
+    stockQuantity: 110,
+    featured: false,
+    trending: true,
+    newArrival: false,
+    rating: 4.4,
+    reviewCount: 76,
+    tags: ['chino', 'formal', 'casual', 'office'],
+    material: '97% Cotton, 3% Elastane',
+    care: ['Machine wash cold', 'Iron on medium', 'Do not bleach'],
+  },
+  {
+    name: 'Graphic Print Hoodie',
+    description: 'Trendy hoodie with unique graphic print. Perfect for street style with kangaroo pocket and drawstring hood.',
+    price: 1899,
+    originalPrice: 2499,
+    discount: 24,
+    category: 'Sweaters',
+    image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500',
+    images: [
+      'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500',
+      'https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=500',
+    ],
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    colors: ['Black', 'White', 'Gray', 'Navy'],
+    inStock: true,
+    stockQuantity: 130,
+    featured: true,
+    trending: true,
+    newArrival: true,
+    rating: 4.6,
+    reviewCount: 145,
+    tags: ['hoodie', 'graphic', 'streetwear', 'casual'],
+    material: '80% Cotton, 20% Polyester',
+    care: ['Machine wash cold', 'Tumble dry low', 'Do not iron print'],
+  },
+];
+
+// Instructions for seeding data:
+// 1. Open browser developer console on your app
+// 2. Make sure you're logged in with admin privileges
+// 3. Run this script to populate products
+
+console.log(`
+📦 Sample Product Data Ready!
+To seed your database:
+1. Import this file in your admin panel or setup page
+2. Use the addProduct function from firestore services
+3. Loop through sampleProductData and add each product
+
+Example code:
+import { addProduct } from './lib/firestore';
+import { sampleProductData } from './lib/firestore/sampleData';
+
+async function seedData() {
+  for (const product of sampleProductData) {
+    await addProduct(product);
+  }
+}
+`);
